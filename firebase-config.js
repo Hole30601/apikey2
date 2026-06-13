@@ -1,9 +1,10 @@
 export const firebaseConfig = { 
-apiKey: "AIzaSyDshOvDwAkUjVJ_lDOG6CTAtMNc0lIxvyI", authDomain: "hoangdeptrai-d1aaa.firebaseapp.com", 
-databaseURL: "https://hoangdeptrai-d1aaa-default-rtdb.asia-southeast1.firebasedatabase.app", 
-projectId: "hoangdeptrai-d1aaa", 
-storageBucket: "hoangdeptrai-d1aaa.firebasestorage.app", 
-messagingSenderId: "764297369562", 
-appId: "1:764297369562:web:488a9b6ff3b30c65f7d2e3", 
-measurementId: "G-8SZGNWE1MJ" 
+apiKey: "AIzaSyCVo80M1ROd97HolI9FQO4LPMjIPefsm4c",
+  authDomain: "dhv2djs8.firebaseapp.com",
+  databaseURL: "https://dhv2djs8-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "dhv2djs8",
+  storageBucket: "dhv2djs8.firebasestorage.app",
+  messagingSenderId: "14122999854",
+  appId: "1:14122999854:web:33a0cdc08bdcc95b69ffbf",
+  measurementId: "G-Z3VBE47VK7"
 };
