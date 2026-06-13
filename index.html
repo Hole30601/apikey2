@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Firebase Key Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="loginBox">
+        <h1>Đăng nhập</h1>
+
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Mật khẩu">
+
+        <button id="loginBtn">
+            Đăng nhập
+        </button>
+    </div>
+
+    <div id="panel" style="display:none;">
+
+        <h1>KEY MANAGER</h1>
+
+        <input id="customKey"
+        placeholder="Nhập key hoặc để trống để random">
+
+        <select id="type">
+            <option value="1day">1 Day</option>
+            <option value="7day">7 Days</option>
+            <option value="30day">30 Days</option>
+            <option value="60day">60 Days</option>
+            <option value="lifetime">Lifetime</option>
+        </select>
+
+        <button id="createBtn">
+            Tạo Key
+        </button>
+
+        <div class="result" id="result">
+            Chưa tạo key
+        </div>
+
+        <div class="list" id="list"></div>
+
+    </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
